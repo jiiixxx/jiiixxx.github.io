@@ -350,14 +350,14 @@
     </div>
 
     <article class="policy" lang="en">
-      <p class="updated">Last updated 1 December 2026</p>
+      <p class="updated">Last updated 7 December 2026</p>
 <p>Mshwar ("the app") works out what a trip in Lebanon will cost in fuel. This policy covers the
 Android and iPhone apps. Mshwar has no accounts: we never ask for your name, email address or phone
 number, and we don't run a database of users.</p>
 
 <h2>What stays on your phone</h2>
-<p>Your cars, saved trips, saved places, monthly driving and settings are stored only on your
-phone. We never receive them. On Android they are left out of device backups. Uninstalling the app
+<p>Your cars, the full tanks you log, saved trips, saved places, recorded drives, monthly driving and
+settings are stored only on your phone. We never receive them. On Android they are left out of device backups. Uninstalling the app
 deletes them.</p>
 
 <h2>Your location</h2>
@@ -365,17 +365,37 @@ deletes them.</p>
 used only while you plan a trip. It's sent to TomTom (below) to find the route and the address,
 and it's never sent to us or kept after the trip is priced.</p>
 
+<h2>Recording a drive</h2>
+<p>"Record a drive" is off until you tap Start. While a drive records, Mshwar uses your phone's
+precise location every second, including with the screen off, to work out the drive's distance,
+speed, stops and hills and what it really cost. A notification (on Android) or the location
+indicator (on iPhone) shows the whole time, and recording ends when you tap Stop or after the car
+has stood still for 10 minutes. The drive's route stays on your phone. Its start and end points are
+sent to TomTom to name the places, and its rough starting area to Open-Meteo for the temperature.</p>
+
+<h2>Shared road speeds</h2>
+<p>After your first recorded drive, Mshwar asks whether to share its road speeds. If you agree, each
+recorded drive sends our server a list of speeds: for each stretch of about 150 m, a small patch of
+road (about 110 × 90 m), the direction, the hour of the week and the speed. It never includes your
+name, any ID for you or your phone, the date or the route, and the first and last 300 m of every
+drive, where people live and work, are never sent. The server adds the speeds to those of other
+drivers and keeps only the totals for each patch and hour, which the app uses to time everyone's
+trips. You can turn sharing off at any time in Settings, under <em>Share road speeds</em>.</p>
+
 <h2>Services the app contacts</h2>
 <ul>
   <li><strong>TomTom</strong> finds routes, live traffic, places and addresses. To do that it
   receives what you type into search and the start and end points of your trip.
   See <a href="https://www.tomtom.com/privacy/">TomTom's privacy policy</a>.</li>
   <li><strong>OpenFreeMap</strong> supplies the map images.</li>
+  <li><strong>Open-Meteo</strong> supplies the temperature where a trip starts, rounded to an area
+  of about 1 km, so the cost can allow for a cold engine and the air conditioning.</li>
   <li><strong>TotalEnergies Lebanon</strong> and <strong>lbprate.com</strong> supply today's
   official fuel prices and the dollar rate.</li>
-  <li><strong>Our price server</strong>, hosted on Cloudflare, supplies prices and the "Fill now or
-  wait?" forecast. It receives no personal information, and it doesn't log or store anything
-  about who asks.</li>
+  <li><strong>Our server</strong>, hosted on Cloudflare, supplies prices, the "Fill now or wait?"
+  forecast and the road speeds along a route you plan, which it receives as the road patches along
+  that route. It also receives shared road speeds (above). It receives no personal information, and
+  it doesn't log or store anything about who asks.</li>
   <li><strong>Google Maps links</strong>: when you share a place from Google Maps to Mshwar, the app
   opens that link to find the place.</li>
 </ul>
@@ -419,27 +439,45 @@ privacy policies apply to it.</p>
 <p>Questions or requests: <a href="mailto:jix.support@gmail.com">jix.support@gmail.com</a></p>
     </article>
     <article class="policy" lang="ar" dir="rtl">
-      <p class="updated">آخر تحديث ١ كانون الأول ٢٠٢٦</p>
+      <p class="updated">آخر تحديث ٧ كانون الأول ٢٠٢٦</p>
 <p>يحسب تطبيق مشوار كلفة الرحلة في لبنان من البنزين أو المازوت. تشمل هذه السياسة تطبيقَي أندرويد
 وآيفون. لا يوجد في مشوار حسابات: لا نطلب اسمك أو بريدك الإلكتروني أو رقم هاتفك، ولا نحتفظ بقاعدة بيانات
 للمستخدمين.</p>
 
 <h2>ما يبقى على هاتفك</h2>
-<p>سياراتك ورحلاتك وأماكنك المحفوظة والقيادة الشهرية والإعدادات تُحفظ على هاتفك فقط ولا تصلنا أبدًا. على
+<p>سياراتك والتفويلات الكاملة التي تسجّلها ورحلاتك وأماكنك المحفوظة والمشاوير المسجّلة والقيادة الشهرية والإعدادات تُحفظ على هاتفك فقط ولا تصلنا أبدًا. على
 أندرويد لا تدخل في النسخ الاحتياطي للجهاز. وتُحذف عند إزالة التطبيق.</p>
 
 <h2>موقعك</h2>
 <p>إذا سمحت بذلك، يستخدم مشوار موقع هاتفك لبدء الرحلة من مكانك، وذلك فقط أثناء التخطيط للرحلة. يُرسَل الموقع
 إلى TomTom (أدناه) لإيجاد الطريق والعنوان، ولا يُرسَل إلينا ولا يُحفظ بعد حساب الكلفة.</p>
 
+<h2>تسجيل مشوار</h2>
+<p>ميزة «سجّل مشوار» متوقفة حتى تضغط «ابدأ». أثناء التسجيل، يستخدم مشوار الموقع الدقيق لهاتفك كل ثانية، حتى
+والشاشة مطفأة، لحساب مسافة المشوار وسرعته ووقفاته والطلعات وكلفته الحقيقية. يظهر إشعار (على أندرويد) أو مؤشّر
+الموقع (على آيفون) طوال الوقت، وينتهي التسجيل عندما تضغط «وقّف» أو بعد أن تبقى السيارة واقفة 10 دقائق. يبقى
+مسار المشوار على هاتفك. تُرسَل نقطتا بدايته ونهايته إلى TomTom لمعرفة اسم المكان، ومنطقة انطلاقه التقريبية إلى
+Open-Meteo لمعرفة الحرارة.</p>
+
+<h2>مشاركة سرعات الطرقات</h2>
+<p>بعد أول مشوار تسجّله، يسألك مشوار إن كنت تريد مشاركة سرعات طرقاته. إذا وافقت، يرسل كل مشوار مسجَّل إلى
+خادمنا قائمة سرعات: لكل مقطع من نحو 150 مترًا، رقعة صغيرة من الطريق (نحو 110 × 90 مترًا) والاتجاه وساعة الأسبوع
+والسرعة. لا تتضمّن أبدًا اسمك ولا أي معرّف لك أو لهاتفك ولا التاريخ ولا المسار، ولا تُرسَل أبدًا أول وآخر 300 متر
+من أي مشوار، حيث يسكن الناس ويعملون. يجمع الخادم السرعات مع سرعات السائقين الآخرين ولا يحفظ إلا المجاميع لكل
+رقعة وساعة، ويستخدمها التطبيق لحساب أوقات رحلات الجميع. يمكنك إيقاف المشاركة في أي وقت من الإعدادات، تحت
+<em>شارك سرعات الطرقات</em>.</p>
+
 <h2>الخدمات التي يتصل بها التطبيق</h2>
 <ul>
   <li><strong>TomTom</strong> لإيجاد الطرق وحركة السير والأماكن والعناوين، ويتلقّى ما تكتبه في البحث
   ونقطتَي بداية الرحلة ونهايتها. راجع <a href="https://www.tomtom.com/privacy/">سياسة الخصوصية لدى TomTom</a>.</li>
   <li><strong>OpenFreeMap</strong> لصور الخريطة.</li>
+  <li><strong>Open-Meteo</strong> للحرارة حيث تبدأ الرحلة، مقرّبةً إلى منطقة من نحو كيلومتر، لتحسب الكلفة
+  المحرّك البارد والمكيّف.</li>
   <li><strong>توتال إنرجيز لبنان</strong> و<strong>lbprate.com</strong> لأسعار المحروقات الرسمية وسعر الدولار.</li>
-  <li><strong>خادم الأسعار الخاص بنا</strong> على Cloudflare للأسعار وتوقّع «املأ الآن أم انتظر؟». لا يتلقّى
-  أي معلومات شخصية، ولا يسجّل أو يحفظ شيئًا عمّن يطلب.</li>
+  <li><strong>خادمنا</strong> على Cloudflare للأسعار وتوقّع «املأ الآن أم انتظر؟» وسرعات الطرقات على طريق
+  تخطّط له، ويتلقّى لذلك رقع الطريق على مسارها. ويتلقّى أيضًا سرعات الطرقات المشارَكة (أعلاه). لا يتلقّى أي
+  معلومات شخصية، ولا يسجّل أو يحفظ شيئًا عمّن يطلب.</li>
   <li><strong>روابط خرائط Google</strong>: عند مشاركة مكان من خرائط Google إلى مشوار، يفتح التطبيق الرابط
   لمعرفة المكان.</li>
 </ul>
